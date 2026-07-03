@@ -19,7 +19,7 @@ I also build CPU renderers, interpreters, virtual machines, digital logic experi
 ## Tech
 
 C, C++, Rust, Lua, Assembly  
-OpenGL, GLSL, SDL2/3, OpenAL, ImGui, CMake, Tracy
+OpenGL, Vulka, GLSL, Slang, SDL3, OpenAL, ImGui, CMake, Tracy
 
 ## Contact
 
