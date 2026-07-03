@@ -14,7 +14,7 @@ I also build CPU renderers, interpreters, virtual machines, digital logic experi
 
 - [Tilky Engine](https://github.com/BenBerke/Tilky-Engine) — sector-based 3D game engine and editor
 - [3D Software Renderer](https://github.com/BenBerke/3D-Software-Renderer) — CPU-side textured 3D renderer in C
-- [C Interpreter](https://github.com/BenBerke/C-Interpreter) — tree-walking interpreter in C
+- [C Interpreter](https://github.com/BenBerke/Rust-VirtualMachine) — Virtual Machine with a custom Assembly compiler in Rust
 
 ## Tech
 
