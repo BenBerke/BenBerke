@@ -12,7 +12,7 @@ I also build CPU renderers, interpreters, virtual machines, digital logic experi
 
 ## Main Projects
 
-- [C++ / Tilky Engine](https://github.com/BenBerke/Tilky-Engine) — sector-based 3D game engine and editor
+- [C++ / Tilky Engine](https://github.com/BenBerke/Tilky-Engine) — Open-source sector-based 3D game engine and editor with an active community
 - [C / 3D Software Renderer](https://github.com/BenBerke/3D-Software-Renderer) — CPU-side textured 3D renderer in C
 - [Rust / Virtual Machine](https://github.com/BenBerke/Rust-VirtualMachine) — Virtual Machine with a custom Assembly compiler in Rust
 
