@@ -4,7 +4,7 @@ Computer Science student at Newcastle University focused on C/C++ systems progra
 
 I have released an free and open source game engine on Steam, [Tilky Engine](https://store.steampowered.com/app/4956400/Tilky_Engine/?beta=0)
 
-My main project is [Tilky Engine](https://github.com/BenBerke/Tilky-Engine), an open-source sector-based 3D game engine and editor built with C++20, OpenGL, SDL3, Lua, OpenAL, ImGui, Tracy, and Rust tooling.
+My main project is [Tilky Engine](https://github.com/BenBerke/Tilky-Engine), an open-source sector-based 3D game engine and editor built with C++20, OpenGL, SDL3, Lua, OpenAL, ImGui, Tracy and Assimp
 
 I also build CPU renderers, compilers, virtual machines, digital logic experiments, and performance-focused tools.
 
